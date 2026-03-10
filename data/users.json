@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Alice",
+    "country": "USA",
+    "totalSpent": 2500
+  },
+  {
+    "name": "Bob",
+    "country": "Canada",
+    "totalSpent": 1500
+  }
+]

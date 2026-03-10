@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Laptop",
+    "category": "Electronics",
+    "salesUnits": 120,
+    "price": 1200,
+    "rating": 4.6
+  },
+  {
+    "name": "Phone",
+    "category": "Electronics",
+    "salesUnits": 200,
+    "price": 800,
+    "rating": 4.4
+  }
+]
